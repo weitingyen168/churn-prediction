@@ -97,8 +97,8 @@ and higher support load and monthly charges push risk up while engagement
 ## Quick start
 
 ```bash
-# 1. Install dependencies
-pip install -r requirements.txt
+# 1. Install dependencies (requirements-dev adds Jupyter for the notebook)
+pip install -r requirements.txt -r requirements-dev.txt
 
 # 2. Generate the dataset (deterministic, offline)
 python data/generate_data.py
