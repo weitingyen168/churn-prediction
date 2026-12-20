@@ -7,11 +7,11 @@ subscription (SaaS / telecom) business and, just as importantly, explains *what
 drives* it. The analysis lives in a narrative notebook; all the reusable logic
 lives in a small, fully tested `src/` package.
 
-> Why this repo stands out: it is **reproducible end to end with no external
-> downloads**. A deterministic generator produces a realistic dataset with a
-> known signal-plus-noise structure, so the model lands at a believable
-> **~0.83 ROC AUC** (not a suspicious 1.0), every chart regenerates from code,
-> and CI executes the whole notebook headless on every push.
+**Design choices:** the data is generated with a fixed seed from a known
+formula plus noise, so the run is reproducible with no downloads and I can check
+whether the model recovers the real drivers. I report PR AUC next to ROC AUC
+because with ~31% churners ROC AUC alone can flatter the model. CI runs the
+notebook end to end on every push.
 
 ## How it fits together
 
