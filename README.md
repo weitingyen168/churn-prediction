@@ -1,6 +1,11 @@
 # churn-prediction
 
-![CI](https://github.com/weitingyen168/churn-prediction/actions/workflows/ci.yml/badge.svg)
+[![CI](https://github.com/weitingyen168/churn-prediction/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/weitingyen168/churn-prediction/actions/workflows/ci.yml)
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
+[![Python 3.11](https://img.shields.io/badge/python-3.11-blue.svg)](https://www.python.org/downloads/release/python-3110/)
+
+> Predicts subscription customer churn and explains what drives it — a fully
+> reproducible, offline ML project with a tested `src/` package and a narrative notebook.
 
 A **notebook-forward supervised ML project** that predicts customer churn for a
 subscription (SaaS / telecom) business and, just as importantly, explains *what
@@ -116,7 +121,9 @@ pytest -q
 
 Tests are fully offline and cover generator determinism, feature-engineering
 shapes/values, and a model-training smoke test that asserts holdout ROC AUC
-beats the baseline.
+beats the baseline. `pytest.ini` enables coverage by default
+(`--cov=src --cov-report=term-missing`), so a per-module coverage summary prints
+after every run and in CI.
 
 ## Project layout
 
